@@ -1,0 +1,7 @@
+{
+  "entry": "scripts/run.py",
+  "network": false,
+  "folders": {
+    "Anime": "read"
+  }
+}
